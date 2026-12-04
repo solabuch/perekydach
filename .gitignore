@@ -1,0 +1,18 @@
+# allowlist: лише код, тести, скрипти й документація
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.uk.md
+!/requirements.txt
+!/install-laptop.ps1
+!/deploy-netbook.ps1
+!/perekydach/
+/perekydach/*
+!/perekydach/*.py
+!/tests/
+/tests/*
+!/tests/*.py
+!/netbook/
+/netbook/*
+!/netbook/setup.sh
